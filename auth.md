@@ -9,5 +9,5 @@ https://github.com/heartcombo/devise/issues/5443
 ## devise_token_auth setting  
 The token will be changed in each request by default.  
 So I had to modify it like this.  
-`config.change_headers_on_each_request = false`
+`config.change_headers_on_each_request = false`  
 https://serip39.hatenablog.com/entry/2022/04/24/200000
